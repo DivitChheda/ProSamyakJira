@@ -1,0 +1,9 @@
+/* App.css - Specific component styles */
+.auth-container {
+  background: var(--bg);
+}
+
+.app-shell {
+  background: var(--bg);
+  color: var(--text);
+}
